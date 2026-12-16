@@ -1,0 +1,31 @@
+# PROJECT-STATE.yaml
+
+# Current operational state of the Workspace Standard repository.
+# Managed by the Workspace Control Plane.
+
+metadata:
+  version: "1.0.0"
+  last_updated: "2026-09-08"
+  status: "DEVELOPMENT"
+
+lifecycle:
+  current_state: "CONSTRUCTION"
+  phase: "PHASE_9"
+
+active_tasks:
+  - task_id: "final-review-and-evidence-generation"
+    objective: "Perform final review of all implemented components, generate evidence showing compliance with Workspace Standard principles, validate authorization flows, and ensure documentation is complete and accurate."
+    status: "DONE"
+    assigned_agent: "Phase9Agent"
+
+locks:
+  # Resource locks for atomic state changes
+  project_state_write: "UNLOCKED"
+  orchestrator_config_write: "UNLOCKED"
+
+evidence_registry:
+  # References to persistent execution evidence
+  last_evidence_id: null
+
+unknowns:
+  - "Final engine integration capability (Cloud/NVIDIA) still under review."
